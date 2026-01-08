@@ -1,0 +1,15 @@
+; OpenDriveCADPack Startup Script
+; Sets classic UI and optimal 3D display settings
+
+; Enable classic menu bar
+MENUBAR
+1
+
+; Close the ribbon for classic interface
+RIBBONCLOSE
+
+; Set high-quality 3D display
+OD3DHI
+
+; Show available commands
+ODCAD

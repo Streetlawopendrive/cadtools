@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ApplicationPackage
+    SchemaVersion="1.0"
+    AppVersion="2.0.0"
+    ProductCode="{7D1F18C5-1B01-4A2B-8C3A-2B1D5E5B1001}"
+    UpgradeCode="{4CC2C0D7-0F6D-4E5C-B74D-0D5B9D2F2002}"
+    Name="OpenDriveCADPack"
+    Description="Open Drive AutoCAD Plugin Pack - Fusion 360-Style 3D Modeling Tools"
+    Author="Open Drive"
+    Icon="./Contents/OpenDriveCADPack.ico"
+    HelpFile="./Contents/README.txt">
+
+  <CompanyDetails
+      Name="Open Drive"
+      Email="support@opendrive.com"
+      Url="https://opendrive.com" />
+
+  <Components>
+    <RuntimeRequirements
+        OS="Win64"
+        Platform="AutoCAD*"
+        SeriesMin="R25.0"
+        SeriesMax="R26.0" />
+
+    <ComponentEntry
+        AppName="OpenDriveCADPack"
+        Version="2.0.0"
+        ModuleName="./Contents/OpenDriveCADPack.dll"
+        AppDescription="Open Drive CAD Tools - Fusion 360-Style 3D Modeling"
+        LoadOnAutoCADStartup="True">
+
+      <Commands>
+        <!-- Core Commands -->
+        <Command Local="ODCAD" Global="ODCAD" />
+        <Command Local="ODCLASSIC" Global="ODCLASSIC" />
+        <Command Local="OD3DHI" Global="OD3DHI" />
+        <Command Local="OD3DLO" Global="OD3DLO" />
+
+        <!-- Quick Primitives -->
+        <Command Local="ODBOX" Global="ODBOX" />
+        <Command Local="ODCYL" Global="ODCYL" />
+        <Command Local="ODSPHERE" Global="ODSPHERE" />
+        <Command Local="ODCONE" Global="ODCONE" />
+        <Command Local="ODWEDGE" Global="ODWEDGE" />
+        <Command Local="ODTORUS" Global="ODTORUS" />
+
+        <!-- Boolean Operations -->
+        <Command Local="ODBOOL" Global="ODBOOL" />
+        <Command Local="ODUNION" Global="ODUNION" />
+        <Command Local="ODSUBTRACT" Global="ODSUBTRACT" />
+        <Command Local="ODINTERSECT" Global="ODINTERSECT" />
+
+        <!-- Edge Operations -->
+        <Command Local="ODFILLETALL" Global="ODFILLETALL" />
+        <Command Local="ODCHAMFERALL" Global="ODCHAMFERALL" />
+
+        <!-- Solid Manipulation -->
+        <Command Local="ODSLICE" Global="ODSLICE" />
+        <Command Local="ODSHELL" Global="ODSHELL" />
+        <Command Local="ODTHICKEN" Global="ODTHICKEN" />
+        <Command Local="ODIMPRINT" Global="ODIMPRINT" />
+
+        <!-- Analysis -->
+        <Command Local="ODANALYZE" Global="ODANALYZE" />
+        <Command Local="ODVOLUME" Global="ODVOLUME" />
+        <Command Local="ODCOG" Global="ODCOG" />
+
+        <!-- Export -->
+        <Command Local="ODSTL" Global="ODSTL" />
+        <Command Local="ODOBJ" Global="ODOBJ" />
+
+        <!-- 3D Arrays -->
+        <Command Local="ODPOLARARRAY3D" Global="ODPOLARARRAY3D" />
+        <Command Local="ODRECTARRAY3D" Global="ODRECTARRAY3D" />
+      </Commands>
+
+    </ComponentEntry>
+  </Components>
+
+</ApplicationPackage>
